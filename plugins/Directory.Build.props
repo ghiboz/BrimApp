@@ -1,0 +1,8 @@
+<Project>
+  <!-- Common settings of the plugin projects (the interfaces and the samples). -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

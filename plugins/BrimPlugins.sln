@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brim.Plugins", "Brim.Plugins\Brim.Plugins.csproj", "{71FCEF51-505D-48BD-8573-54F7B613B514}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{5B0C6E3A-1C8E-4F43-9C6B-6A1C2E3D4F50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Brim.Plugin.Stocks", "samples\Brim.Plugin.Stocks\Brim.Plugin.Stocks.csproj", "{8F81E4B4-4F32-412A-87D5-88878C9CC74F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71FCEF51-505D-48BD-8573-54F7B613B514}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71FCEF51-505D-48BD-8573-54F7B613B514}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71FCEF51-505D-48BD-8573-54F7B613B514}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71FCEF51-505D-48BD-8573-54F7B613B514}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F81E4B4-4F32-412A-87D5-88878C9CC74F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F81E4B4-4F32-412A-87D5-88878C9CC74F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F81E4B4-4F32-412A-87D5-88878C9CC74F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F81E4B4-4F32-412A-87D5-88878C9CC74F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8F81E4B4-4F32-412A-87D5-88878C9CC74F} = {5B0C6E3A-1C8E-4F43-9C6B-6A1C2E3D4F50}
+	EndGlobalSection
+EndGlobal

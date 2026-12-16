@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Sample Brim plugin: a few stocks with price and change of the day (Yahoo Finance, delayed).
+    Build it and put Brim.Plugin.Stocks.dll in a "Plugins" folder next to Brim.exe or in
+    %LOCALAPPDATA%\Brim\Plugins. In Debug it is copied there by itself (see the target below).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>Brim.Plugin.Stocks</RootNamespace>
+    <AssemblyName>Brim.Plugin.Stocks</AssemblyName>
+    <!-- Shown by Brim when it asks whether to turn the plugin on. -->
+    <Product>Stocks</Product>
+    <Company>Brim sample</Company>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The interfaces: needed to compile, but Brim has its own copy (Private=false: not copied next to the plugin). -->
+    <ProjectReference Include="..\..\Brim.Plugins\Brim.Plugins.csproj" Private="false" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <!-- Debug: the plugin goes straight into %LOCALAPPDATA%\Brim\Plugins\Brim.Plugin.Stocks (Brim asks the first time). -->
+  <Target Name="CopyToBrimPlugins" AfterTargets="Build" Condition="'$(Configuration)' == 'Debug' and '$(OS)' == 'Windows_NT'">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(LOCALAPPDATA)\Brim\Plugins\$(AssemblyName)" />
+  </Target>
+
+</Project>

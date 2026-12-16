@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    What a Brim plugin sees of Brim: the interfaces a plugin implements (IBrimPlugin) and the services
+    Brim gives it (IPluginHost). A plugin references this dll to compile; at run time it uses the copy
+    inside Brim.exe, so it must not ship its own (Private=false, see the sample in samples/).
+    It lives in the public repository (ghiboz/BrimApp) and Brim builds it from there.
+    AssemblyVersion stays fixed while the interfaces stay compatible: a plugin built for 1.x keeps
+    working with every Brim that has a 1.x API. Not obfuscated: it is a public contract.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>Brim.Plugins</RootNamespace>
+    <AssemblyName>Brim.Plugins</AssemblyName>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <Version>1.0.0</Version>
+    <Company>Brim</Company>
+    <Product>Brim plugin interfaces</Product>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+</Project>
